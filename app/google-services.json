@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "566017392546",
+    "project_id": "ksaturno-f41r51j1",
+    "storage_bucket": "ksaturno-f41r51j1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:566017392546:android:f3c1c0c31dba7314c9fcfb",
+        "android_client_info": {
+          "package_name": "com.example.ksaturno"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA5VEWNQD7reY3wbf4a3yl5gYiE8u-cuiI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

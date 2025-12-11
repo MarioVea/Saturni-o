@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Log-in Tech</string>
+    <string name="logo_description">Logo image</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="default_notification_channel_id">fcm_default_channel</string>
+</resources>

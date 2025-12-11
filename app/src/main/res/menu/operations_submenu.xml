@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/new_installation"
+        android:title="Instalaciones" />
+    <item
+        android:id="@+id/active_services"
+        android:title="Servicios" />
+    <item
+        android:id="@+id/checklist_items"
+        android:title="Checklist" />
+    <item
+        android:id="@+id/evidence_upload"
+        android:title="Subir Evidencias" />
+</menu>
